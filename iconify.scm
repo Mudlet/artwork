@@ -5,7 +5,7 @@
 ;http://www.gimptalk.com/forum/broken-scripts-t33501.html
 ;Resubmission to Gimp Plugin Registry & GimpTalk by Gargy
 ;Modified for Gimp 2.8 by Roland Clobus
-;Modified for the hell of it by Stepen Lyons <slysven@virginmedia,com>
+;Modified for the hell of it by Stepen Lyons <slysven1@pm.me>
 ;------------
 ;Description...: Iconify plug-in converts a single layer of a single image into a multi-layered image ready to be saved as a Windows icon.
 ;The new image will contain all standard sizes (16x16, 32x32, 48x48) at all standard bit depths (16 colors, 256 colors, 32-bit RGBA), with transparency support.
